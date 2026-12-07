@@ -1,2 +1,1 @@
 This is hard reset practice
-This line is for revert practice
